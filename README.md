@@ -22,7 +22,7 @@
 
 ## 🚀 About the Course
 
-Welcome to the **Python Programming Masterclass by AlephIQ**!
+Welcome to the **Python Programming Masterclass by AlephIQ Developer**!
 
 This repository contains a structured, practical, and visual journey through Python programming — starting from the fundamentals and progressing towards advanced concepts used in real-world software development.
 
