@@ -521,5 +521,5 @@ If you find this course useful:
   <strong>Start with the basics. Build with confidence. Engineer with understanding.</strong>
 </p>
 
-<h3 align="center">ALEPHIQ</h3>
+<h3 align="center">ALEPHIQ Developer</h3>
 <p align="center"><i>Explore. Understand. Build.</i></p>
